@@ -1,2 +1,2 @@
-# AI-Fest-Game
+# Hala Bira Game
 
